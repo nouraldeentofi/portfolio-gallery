@@ -1,4 +1,4 @@
-# Portfolio Gallery — Twenty-Six Worlds, One Designer
+# Portfolio Gallery: One Hundred Twenty Worlds, One Designer
 
 A showcase of **120 distinct, self-contained portfolio web designs** — twenty fictional personas,
 six immersive scroll-experiences, seventy-four interactive machines, and **twenty epic-scale worlds
@@ -8,7 +8,7 @@ heist crew, emergency room, seven wonders, stadium concert, power grid, streamin
 quest) — all starring the real Nour Aldeen Tofi**.
 Every design is a single hand-crafted HTML file using HTML, CSS, Canvas, Spline, Three.js, Matter.js, Web Audio, and GSAP.
 
-**▶ Live site:** https://nourtofi.github.io/portfolio-gallery/
+**▶ Live site:** https://nouraldeentofi.com/gallery/
 
 Designed & built by **Nour Aldeen Tofi**.
 
